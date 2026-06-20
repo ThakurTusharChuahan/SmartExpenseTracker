@@ -1,0 +1,7 @@
+SMART FINANCE MANAGER REPORT
+
+Tushar22 | ₹363.0 | Travel
+Tushar33 | ₹2321.0 | Education
+ajj ka kam | ₹62871.0 | Food
+
+TOTAL EXPENSE = ₹65555.0

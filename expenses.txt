@@ -1,0 +1,4 @@
+AMan,2000.0,Shopping
+Aman1,300.0,Education
+Manish,500.0,Travel
+Manish1,34534.0,Other
